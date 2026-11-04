@@ -2,18 +2,17 @@ package com.example.panalsuite.ui.create
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.model.Priority
 import com.example.panalsuite.domain.model.Role
 import com.example.panalsuite.domain.model.Ticket
 import com.example.panalsuite.domain.model.TicketStatus
 import com.example.panalsuite.domain.repository.AuthRepository
-import com.example.panalsuite.domain.repository.TicketRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.launch
-import java.util.UUID
 
 class CreateTicketViewModel(
     private val ticketRepository: TicketRepository,

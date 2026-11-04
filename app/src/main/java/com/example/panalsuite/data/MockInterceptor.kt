@@ -1,4 +1,4 @@
-package Data
+package com.example.panalsuite.data
 
 import okhttp3.Interceptor
 import okhttp3.MediaType.Companion.toMediaType

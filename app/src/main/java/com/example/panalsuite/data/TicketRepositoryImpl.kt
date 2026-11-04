@@ -1,14 +1,12 @@
-package com.example.panalsuite.data.repository
+package com.example.panalsuite.data
 
-import com.example.panalsuite.data.local.TicketDao
-import com.example.panalsuite.data.local.TicketEntity
+import com.example.panalsuite.data.TicketDao
+import com.example.panalsuite.domain.TicketRepository
+import com.example.panalsuite.data.TicketEntity
 import com.example.panalsuite.domain.model.Comment
 import com.example.panalsuite.domain.model.Evidence
-import com.example.panalsuite.domain.model.Priority
-import com.example.panalsuite.domain.model.Role
 import com.example.panalsuite.domain.model.Ticket
 import com.example.panalsuite.domain.model.TicketStatus
-import com.example.panalsuite.domain.repository.TicketRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 

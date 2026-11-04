@@ -2,9 +2,9 @@ package com.example.panalsuite.ui.inbox
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.model.Role
 import com.example.panalsuite.domain.repository.AuthRepository
-import com.example.panalsuite.domain.repository.TicketRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

@@ -1,4 +1,4 @@
-package com.example.panalsuite.domain.repository
+package com.example.panalsuite.domain
 
 import com.example.panalsuite.domain.model.Comment
 import com.example.panalsuite.domain.model.Evidence

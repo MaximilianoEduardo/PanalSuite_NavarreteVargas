@@ -2,12 +2,11 @@ package com.example.panalsuite.ui.detail
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.model.Comment
 import com.example.panalsuite.domain.model.Evidence
-import com.example.panalsuite.domain.model.Role
 import com.example.panalsuite.domain.model.TicketStatus
 import com.example.panalsuite.domain.repository.AuthRepository
-import com.example.panalsuite.domain.repository.TicketRepository
 import com.example.panalsuite.util.LocationSimulator
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

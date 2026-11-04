@@ -6,8 +6,8 @@ import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.navArgument
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.repository.AuthRepository
-import com.example.panalsuite.domain.repository.TicketRepository
 import com.example.panalsuite.ui.auth.LoginScreen
 import com.example.panalsuite.ui.auth.LoginViewModel
 import com.example.panalsuite.ui.create.CreateTicketScreen

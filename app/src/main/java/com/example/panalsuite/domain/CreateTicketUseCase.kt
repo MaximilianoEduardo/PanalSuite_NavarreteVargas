@@ -1,7 +1,7 @@
-package com.example.panalsuite.domain.usecase
+package com.example.panalsuite.domain
 
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.model.Ticket
-import com.example.panalsuite.domain.repository.TicketRepository
 
 class CreateTicketUseCase(
     private val ticketRepository: TicketRepository

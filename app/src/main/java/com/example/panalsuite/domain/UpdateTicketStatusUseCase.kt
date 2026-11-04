@@ -1,9 +1,10 @@
 package com.example.panalsuite.domain.usecase
 
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.model.Comment
 import com.example.panalsuite.domain.model.Evidence
 import com.example.panalsuite.domain.model.TicketStatus
-import com.example.panalsuite.domain.repository.TicketRepository
+
 
 class UpdateTicketStatusUseCase(
     private val ticketRepository: TicketRepository

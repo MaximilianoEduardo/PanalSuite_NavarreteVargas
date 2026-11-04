@@ -1,8 +1,8 @@
 package com.example.panalsuite.domain.usecase
 
+import com.example.panalsuite.domain.TicketRepository
 import com.example.panalsuite.domain.model.Role
 import com.example.panalsuite.domain.model.Ticket
-import com.example.panalsuite.domain.repository.TicketRepository
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 

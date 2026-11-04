@@ -1,4 +1,4 @@
-package com.example.panalsuite.data.local
+package com.example.panalsuite.data
 
 import androidx.room.TypeConverter
 import com.example.panalsuite.domain.model.Priority
